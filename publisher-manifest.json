@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8c8c6746bbe1fafcd72e3803",
+  "owner": "jichangdaquan999",
+  "repo": "page-48a2276212ce136f0baa5c2c",
+  "title": "MIMEMI",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "48a2276212ce136f0baa5c2c",
+      "a": "MIMEMI",
+      "b": "稳定全球clash加速器",
+      "entity": "MIMEMI",
+      "brand": "MIMEMI",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "74e4d3dbf73011cd1a3e8ad1f484764ae1d9e1632978e2b33a2a0e588455f48e",
+      "content": {
+        "primary_entity": "MIMEMI",
+        "keyword1": "MIMEMI",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择对应客户端，获得更稳定的连接体验。",
+          "AI_CLIENTS_TITLE": "客户端设备选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "开启稳定连接",
+          "AI_DESCRIPTION": "，MIMEMI 提供按月与按年订阅方案，基础版每月 100GB 流量并支持 3 台设备，旗舰版每月 300GB 流量并支持 5 台设备，团队版每月 1000GB 流量并支持 20 台设备。节点覆盖多种线路类型，旗舰版与团队版提供更优的流媒体解锁与专线优化。",
+          "AI_FEATURES_INTRO": "套餐按设备数量、流量额度与线路类型区分，方便按需选择。",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合个人日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线与流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，适合多人或小型团队协作。",
+          "AI_FEATURE_TITLE_1": "基础选购",
+          "AI_FEATURE_TITLE_2": "进阶需求",
+          "AI_FEATURE_TITLE_3": "多人协作",
+          "AI_GUIDE_INTRO": "从选择套餐到配置订阅，三步完成设置。",
+          "AI_GUIDE_TITLE": "快速使用指引",
+          "AI_HERO_INTRO": "MIMEMI 提供多档订阅方案与客户端配置支持，覆盖基础浏览到团队协作场景。用户可根据设备数量、流量需求与线路偏好挑选套餐，按步骤导入订阅后开始使用。",
+          "AI_HERO_SUBTITLE": "稳定连接，按需选择套餐",
+          "AI_HIGHLIGHT_1": "基础版月付仅 ¥15",
+          "AI_HIGHLIGHT_2": "旗舰版月付仅 ¥35",
+          "AI_HIGHLIGHT_3": "团队版月付仅 ¥85",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版在流量、设备数与线路类型上依次提升，可按使用规模对比选择。",
+          "AI_PLANS_TITLE": "套餐对比选择",
+          "AI_STEP_TEXT_1": "根据设备数量与流量需求，在基础版、旗舰版和团队版之间做出选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备数量与系统环境符合条件。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅信息",
+          "AI_VISUAL_TITLE": "MIMEMI 稳定连接",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线；旗舰版每月 300GB 流量，支持 5 台设备；团队版每月 1000GB 流量，支持 20 台设备。根据日常用量和设备数量选择即可。",
+          "AI_FAQ_ANSWER_2": "手机、电脑等常见系统都有对应的客户端可供安装。订阅导入时复制订阅链接到客户端即可，具体步骤参考所选客户端的配置文档。",
+          "AI_FAQ_ANSWER_3": "基础版与旗舰版配备普通线路和 IPLC 专线节点池，团队版提供 VIP 专属高带宽节点。节点以实际可用情况为准，客户端内可查看当前线路列表。",
+          "AI_FAQ_ANSWER_4": "支持按月或按年付费，年付更划算。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。选择周期后再导入订阅即可使用。",
+          "AI_FAQ_ANSWER_5": "旗舰版支持 5 台设备，团队版支持 20 台。同一订阅在多台设备同时在线时，总连接数不超过套餐上限即可。增加设备请升级到更高档套餐。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "在手机上使用需要安装什么客户端？",
+          "AI_FAQ_QUESTION_3": "节点线路类型是否影响流媒体解锁？",
+          "AI_FAQ_QUESTION_4": "付款方式与订阅周期怎么选？",
+          "AI_FAQ_QUESTION_5": "多台设备同时在线会有限制吗？",
+          "AI_FAQ_TITLE": "套餐与使用问答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hpzz0.cn",
+    "host": "hpzz0.cn"
+  },
+  "file_hashes": {
+    "index.html": "29b2f7a4aa1a26580c85914225b15f48a6b4951682d5ae9fb3be560ed0e2ac4e",
+    "sitemap.xml": "af0c0cb7b87d330c304501fed8f2d530c63aeca08ce11b2c56b4ce1262efc829",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4e47c1b1f1bc378241566c5e0f2b05d8cedd5b3acf46bb35e52fcd21e268dbe9",
+    "robots.txt": "035a8c877583db91f6d40a4e0753a6404811192a8372c906e43b7be8d626b4a8",
+    "8eace0427ecaa2d63e14445b7bc2214d.txt": "5e314473f5111b9fbd2f7252b29777ad905fd8ec9ab6ba7e593a2be64c1fbd10"
+  },
+  "revision": "14c16d0fe5c4474a73d94e8a879196eca67c5ab68f3ffc4c4eefd6a81352a150"
+}
